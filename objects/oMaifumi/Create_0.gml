@@ -1,0 +1,76 @@
+///
+randomize();
+anger = 0;
+spd = 2;
+timer = irandom_range(0, 240);
+count = 0;
+min_x = 84 + (sprite_width / 2);
+max_x = 623 - (sprite_width / 2);
+global.data.play_area = [84, 31, 623, 335];
+dest_x = undefined;
+state = new AirState("Idle", self);
+xscale = 3;
+yscale = 3;
+state.add("Idle",
+	{
+		enter : function () {
+			speed = 0;
+			sprite_index = sMaiIdle;
+		},
+		step : function () {
+			count++;
+			if (count >= timer) {
+				state.change("Walk");
+			}
+		}
+	}
+);
+state.add("Walk", 
+	{
+		enter: function () {
+			timer = irandom_range(60, 240);
+			count = 0;
+			direction = choose(180, 0);
+			speed = spd;
+			spd = 2;
+			idle_count = irandom_range(30, 240);
+			sprite_index = sMaiRun;
+			if (!is_undefined(global.data[$"last_click"])) {
+				direction = point_direction(x, y, global.data.last_click, y);
+				dest_x = global.data.last_click;
+				global.data.last_click = undefined;
+			}
+		},
+		step : function () {
+			if (dest_x != undefined and abs(dest_x - x) < spd) {
+				dest_x = undefined;
+				idle_count = 0;
+			}
+			if (is_undefined(dest_x)) {
+				idle_count--;
+			}
+			
+			if ((x + speed > max_x and direction == 0) or (x - speed < min_x and direction == 180)) {
+				if (!is_undefined(dest_x)) {
+					dest_x = undefined;
+					idle_count = 0;
+				} else {
+					direction = direction == 0 ? 180 : 0;
+				}
+				
+			}
+			switch (direction) {
+				case 0:
+					image_xscale = 3;
+					break;
+				case 180:
+					image_xscale = -3;
+					break;
+			}
+			x = clamp(x, min_x, max_x);
+			if (idle_count <= 0) {
+				state.change("Idle");
+			}
+		}
+	}
+)

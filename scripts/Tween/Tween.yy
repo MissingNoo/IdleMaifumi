@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Tween",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Tween",
+  "parent":{
+    "name":"TweenLib",
+    "path":"folders/Scripts/TweenLib.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
