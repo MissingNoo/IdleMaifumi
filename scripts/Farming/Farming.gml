@@ -23,8 +23,12 @@ function Soil(id) constructor {
 	crop = undefined;
 	watered = false;
 	static plant = function (cropname) {
-		crop = variable_clone(global.crops[$cropname]);
-		global.data.coins -= crop.price;
+		if (!is_undefined(global.crops[$cropname])) {
+			crop = variable_clone(global.crops[$cropname]);
+			global.data.coins -= crop.price;
+		} else {
+			show_debug_message($"Crop {cropname} doesn't exist!");
+		} 
 		return self;
 	}
 	static water = function () {

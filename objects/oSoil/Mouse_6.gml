@@ -1,1 +1,1 @@
-soil.plant("firstcrop");
+soil.plant("Cabbage");

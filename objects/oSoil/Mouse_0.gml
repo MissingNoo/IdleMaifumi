@@ -1,1 +1,1 @@
-soil.watered = true;
+soil.water();
