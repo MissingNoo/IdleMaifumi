@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Farming",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Farming",
+  "parent":{
+    "name":"Farming",
+    "path":"folders/Farming.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
