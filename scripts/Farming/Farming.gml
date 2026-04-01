@@ -36,10 +36,14 @@ function Soil(id) constructor {
 		return self;
 	}
 	static harvest = function () {
+		if (is_undefined(crop) or crop.stage < 2) {
+			return false;
+		}
 		watered = false;
 		global.data.coins += crop.sell;
 		crop = undefined;
-		return self;
+		instance_create_depth(0, 0, oMaifumi.depth - 1, oTalk, {text : "Yum!"});
+		return true;
 	}
 }
 

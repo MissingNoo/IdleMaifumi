@@ -1,5 +1,3 @@
-//yscale = 2.3
-//xscale = 3.2;
 if (!instance_exists(oAngy)) {
 	state.change("Idle");
 	count = 0;

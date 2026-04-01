@@ -73,4 +73,5 @@ state.add("Walk",
 			}
 		}
 	}
-)
+);
+instance_create_depth(x, y, depth - 1, oTalk, { text : "Lorem ipsum dolor sit amet."});

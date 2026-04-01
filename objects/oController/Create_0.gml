@@ -17,3 +17,4 @@ fade_area = function (callback) {
 }
 event_user(0);
 depth = -3000;
+cursor_sprite = sCursor;
