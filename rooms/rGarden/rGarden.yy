@@ -1,25 +1,21 @@
 {
   "$GMRoom":"v1",
-  "%Name":"Room1",
+  "%Name":"rGarden",
   "creationCodeFile":"",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_38F34010","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_66D9F9E1","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_16B37399","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_343E2AA3","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_2B80453E","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_1F044EDE","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_2AA1FC1","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_16B37399","path":"rooms/rGarden/rGarden.yy",},
+    {"name":"inst_343E2AA3","path":"rooms/rGarden/rGarden.yy",},
+    {"name":"inst_2B80453E","path":"rooms/rGarden/rGarden.yy",},
+    {"name":"inst_1F044EDE","path":"rooms/rGarden/rGarden.yy",},
+    {"name":"inst_2AA1FC1","path":"rooms/rGarden/rGarden.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_16B37399","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":1,"imageSpeed":0.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_16B37399","objectId":{"name":"oBG","path":"objects/oBG/oBG.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
-        {"$GMRInstance":"v4","%Name":"inst_66D9F9E1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_66D9F9E1","objectId":{"name":"oMaifumi","path":"objects/oMaifumi/oMaifumi.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":352.0,"y":336.0,},
-        {"$GMRInstance":"v4","%Name":"inst_38F34010","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38F34010","objectId":{"name":"oController","path":"objects/oController/oController.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_343E2AA3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_343E2AA3","objectId":{"name":"oSoil","path":"objects/oSoil/oSoil.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oSoil","path":"objects/oSoil/oSoil.yy",},"propertyId":{"name":"soilid","path":"objects/oSoil/oSoil.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"soil1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":112.0,"y":336.0,},
@@ -38,10 +34,10 @@
       ],"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_1","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"sBG","path":"sprites/sBG/sBG.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"Room1",
+  "name":"rGarden",
   "parent":{
-    "name":"MaiStrip",
-    "path":"MaiStrip.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

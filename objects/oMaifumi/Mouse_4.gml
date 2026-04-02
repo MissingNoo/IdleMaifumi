@@ -6,6 +6,7 @@ if (!instance_exists(oAngy)) {
 	anger++;
 	if (anger > 10) {
 		spd = 3;
+		talk(random_phrase("angry"));
 		state.change("Walk");
 		instance_create_depth(x, y, depth - 10, oAngy);
 		anger = 0;

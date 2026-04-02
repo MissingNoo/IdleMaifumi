@@ -6,7 +6,7 @@ global.farmplots = {
 global.crops = {
 	
 };
-function Crop(_name, _sprite, _seed, _time, _price, _sellprice) constructor {
+function Crop(_name, _sprite, _seed, _xp, _time, _price, _sellprice) constructor {
 	name = _name;
 	sprite = _sprite;
 	seed = _seed;
@@ -15,6 +15,7 @@ function Crop(_name, _sprite, _seed, _time, _price, _sellprice) constructor {
 	stage = 0;
 	price = _price;
 	sell = _sellprice;
+	xp = _xp;
 	global.crops[$name] = self;
 }
 
@@ -23,16 +24,24 @@ function Soil(id) constructor {
 	crop = undefined;
 	watered = false;
 	static plant = function (cropname) {
+		if (!is_undefined(crop)) {
+			return self;
+		}
 		if (!is_undefined(global.crops[$cropname])) {
 			crop = variable_clone(global.crops[$cropname]);
 			global.data.coins -= crop.price;
+			talk(random_phrase("planting"));
 		} else {
-			show_debug_message($"Crop {cropname} doesn't exist!");
+			talk($"Crop {cropname} doesn't exist!");
 		} 
 		return self;
 	}
 	static water = function () {
+		if (watered) {
+			return self;
+		}
 		watered = true;
+		talk(random_phrase("watering"));
 		return self;
 	}
 	static harvest = function () {
@@ -41,10 +50,11 @@ function Soil(id) constructor {
 		}
 		watered = false;
 		global.data.coins += crop.sell;
+		global.data.xp += crop.xp;
 		crop = undefined;
-		instance_create_depth(0, 0, oMaifumi.depth - 1, oTalk, {text : "Yum!"});
+		talk(random_phrase("harvesting"));
 		return true;
 	}
 }
 
-new Crop("Cabbage", sCropWorld, sCropSeed, 60 * 5, 5, 8);
+new Crop("Cabbage", sCropWorld, sCropSeed, 10, 60 * 5, 5, 8);

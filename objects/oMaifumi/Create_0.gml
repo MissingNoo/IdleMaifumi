@@ -1,4 +1,5 @@
 ///
+
 randomize();
 anger = 0;
 spd = 2;
@@ -71,7 +72,13 @@ state.add("Walk",
 			if (idle_count <= 0) {
 				state.change("Idle");
 			}
+		},
+		leave : function () {
+			if (irandom_range(0, 100) >= 85) {
+				talk(random_phrase("idle"));
+			}
 		}
 	}
 );
-instance_create_depth(x, y, depth - 1, oTalk, { text : "Lorem ipsum dolor sit amet."});
+depth = -1000;
+talk("Lorem ipsum dolor sit amet.");

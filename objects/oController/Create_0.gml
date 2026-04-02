@@ -2,6 +2,7 @@ basedata = {
 	coins : 0,
 	level : 1,
 	xp : 0,
+	need_xp : 100,
 	food: 50,
 	fun : 67,
 	last_click : undefined,
@@ -18,3 +19,7 @@ fade_area = function (callback) {
 event_user(0);
 depth = -3000;
 cursor_sprite = sCursor;
+if (room == rInit) {
+	room_goto_next();
+}
+alarm[1] = 240;

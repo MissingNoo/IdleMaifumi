@@ -27,8 +27,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"FirstCrop",
-    "path":"folders/Farming/Crops/FirstCrop.yy",
+    "name":"Cabbage",
+    "path":"folders/Farming/Crops/Cabbage.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

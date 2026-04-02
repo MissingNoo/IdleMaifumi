@@ -8,5 +8,27 @@ if (device_mouse_check_button_pressed(0, mb_left)) {
 	#endregion
 }
 if (keyboard_check_pressed(vk_home)) {
-	fade_area(function () {oBG.image_index = 1; unfade_area();});
+	fade_area(function () {room_goto(room == rGarden ? rInside : rGarden) unfade_area();});
 }
+if (global.data.xp >= global.data.need_xp) {
+	global.data.xp -= global.data.need_xp;
+	global.data.need_xp += 10;
+	global.data.level++;
+}
+
+#region grow plants
+struct_foreach(global.farmplots, function (i, plot) {
+	var crop = plot.crop;
+	if (!is_undefined(crop) and crop.stage < 2) {
+		crop.time += plot.watered ? 1 : 0.5;
+		if (crop.time > crop.growth_time) {
+			crop.time = 0;
+			crop.stage++;
+			if (crop.stage == 2) {
+				talk(random_phrase("plant_grew"));
+			}
+		}
+	}
+})
+
+#endregion

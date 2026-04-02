@@ -19,6 +19,9 @@ function AirState(base, _owner) constructor {
 		if (!is_undefined(states[$name][$"enter"])) {
 			states[$name].enter();
 		}
+		if (!is_undefined(states[$name][$"leave"])) {
+			states[$name].leave();
+		}
 	}
 	static step = function() {
 		states[$current_state].step();
