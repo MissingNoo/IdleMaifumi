@@ -25,16 +25,17 @@ function Soil(id) constructor {
 	watered = false;
 	static plant = function (cropname) {
 		if (!is_undefined(crop)) {
-			return self;
+			return false;
 		}
 		if (!is_undefined(global.crops[$cropname])) {
 			crop = variable_clone(global.crops[$cropname]);
 			global.data.coins -= crop.price;
 			talk(random_phrase("planting"));
+			return true;
 		} else {
 			talk($"Crop {cropname} doesn't exist!");
+			return false;
 		} 
-		return self;
 	}
 	static water = function () {
 		if (watered) {

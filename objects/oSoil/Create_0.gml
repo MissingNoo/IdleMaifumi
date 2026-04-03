@@ -9,3 +9,7 @@ if (is_undefined(global.farmplots[$soilid])) {
 		soil[$_names[i]] = _soil[$_names[i]];
 	}
 }
+off_direction = 1;
+crop_offset = 0;
+last_crop = undefined;
+alpha = 1;

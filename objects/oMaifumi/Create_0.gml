@@ -43,9 +43,20 @@ state.add("Walk",
 			}
 		},
 		step : function () {
-			if (dest_x != undefined and abs(dest_x - x) < spd) {
+			if (dest_x != undefined and (abs(dest_x - x) < spd or (!is_undefined(global.next_room) and (x == min_x or x == max_x)))) {
 				dest_x = undefined;
 				idle_count = 0;
+				if (!is_undefined(global.next_room)) {
+					oController.fade_area(function () {
+						if (is_undefined(global.next_room)) {
+							exit;
+						}
+						room = global.next_room;
+						x = global.new_pos;
+						oController.unfade_area();
+						global.next_room = undefined;
+					});
+				}
 			}
 			if (is_undefined(dest_x)) {
 				idle_count--;
@@ -68,7 +79,6 @@ state.add("Walk",
 					image_xscale = -3;
 					break;
 			}
-			x = clamp(x, min_x, max_x);
 			if (idle_count <= 0) {
 				state.change("Idle");
 			}
@@ -81,4 +91,4 @@ state.add("Walk",
 	}
 );
 depth = -1000;
-talk("Lorem ipsum dolor sit amet.");
+//talk("Lorem ipsum dolor sit amet.");

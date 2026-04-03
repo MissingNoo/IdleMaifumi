@@ -1,3 +1,4 @@
+x = clamp(x, min_x, max_x);
 anger = clamp(anger - 0.02, 0, 15);
 if (!is_undefined(global.data[$"last_click"])) {
 	state.change("Walk");

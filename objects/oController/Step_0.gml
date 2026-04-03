@@ -24,11 +24,12 @@ struct_foreach(global.farmplots, function (i, plot) {
 		if (crop.time > crop.growth_time) {
 			crop.time = 0;
 			crop.stage++;
-			if (crop.stage == 2) {
+			if (crop.stage == 2 and room != rGarden) {
 				talk(random_phrase("plant_grew"));
 			}
 		}
 	}
 })
-
 #endregion
+
+draw_coins = lerp(draw_coins, global.data.coins, 0.1);

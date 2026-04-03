@@ -1,3 +1,5 @@
+//var sc = gpu_get_scissor();
+//gpu_set_scissor()
 var _x = x;
 var _y = y - oMaifumi.sprite_height - 26;
 draw_set_alpha(image_alpha);
