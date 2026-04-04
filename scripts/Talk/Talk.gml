@@ -7,7 +7,8 @@ phrases = {
 		"Six Seven",
 		"Burp",
 		"Wan",
-		"I'm on your ceiling"
+		"I'm on your ceiling",
+        "I'm God's eepyest soldier!"
 	],
 	watering : [
 		"Grow little ones!"
