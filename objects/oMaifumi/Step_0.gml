@@ -6,3 +6,6 @@ if (!is_undefined(global.data[$"last_click"])) {
 state.step();
 yscale = lerp(yscale, 3, 0.3);
 xscale = lerp(xscale, 3, 0.3);
+if (room == rDeathPunch) {
+	instance_destroy();
+}

@@ -27,6 +27,9 @@ phrases = {
 	]
 }
 function talk(msg){
+	if (!instance_exists(oMaifumi)) {
+		exit;
+	}
 	instance_create_depth(0, 0, oMaifumi.depth - 1, oTalk, {text : msg});
 }
 
