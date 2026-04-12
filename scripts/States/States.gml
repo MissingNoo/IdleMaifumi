@@ -26,4 +26,10 @@ function AirState(base, _owner) constructor {
 	static step = function() {
 		states[$current_state].step();
 	}
+	static draw = function() {
+		if (!is_undefined(states[$current_state][$"draw"])) {
+			states[$current_state].draw();
+		}
+		
+	}
 }

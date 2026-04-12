@@ -10,4 +10,4 @@ ended = true;
 //dbg_slider(ref_create(self, "xoff"), -60, 60, "xoff")
 //dbg_slider(ref_create(self, "yoff"), -60, 60, "yoff")
 //dbg_slider(ref_create(self, "xscale"), -60, 60, "xscale")
-//dbg_slider(ref_create(self, "yscale"), -60, 60, "yscale")
+//dbg_slider(ref_create(self, "yscale"), -60, 60, "yscale") 

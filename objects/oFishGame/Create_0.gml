@@ -1,0 +1,12 @@
+got_fish = false;
+alarm[0] = irandom_range(30, 120);
+x = oMaifumi.x;
+y = oMaifumi.y;
+reelpos = 0;
+rmax = sprite_get_height(sFishBar) / 2 * -1;
+rmin = sprite_get_height(sFishBar) / 2;
+reelforce = 1;
+reeling = false;
+fishpos = 0;
+fishlerp = 0;
+percent = 0;

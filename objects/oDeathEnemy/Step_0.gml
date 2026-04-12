@@ -7,9 +7,9 @@ if (dead) {
 	}
 	image_xscale -= 0.02;
 	image_yscale -= 0.02;
-	speed += .7;
+	speed += 0.7;
 	vspeed -= vspd;
-	image_alpha -= .02;
+	image_alpha -= 0.02;
 	image_angle += 20;
 } else {
 	direction = point_direction(x, y, oDeathPlayer.x, y);
