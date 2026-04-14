@@ -7,7 +7,7 @@ draw_set_halign(fa_right);
 draw_text_transformed(
 	612,
 	360,
-	$"{oDeathPlayer.time / 100}, {oDeathPlayer.combo}x",
+	$"{oDeathPlayer.time / 100}, K:{oDeathPlayer.kills}, {oDeathPlayer.combo}x",
 	oDeathPlayer.txscale,
 	oDeathPlayer.tyscale,
 	oDeathPlayer.text_angle
